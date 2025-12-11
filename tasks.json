@@ -1,0 +1,29 @@
+{
+  "tasks": [
+    {
+      "name": "clean",
+      "cmds": ["rm -rf ./bin", "mkdir -p ./bin"],
+      "deps": []
+    },
+    {
+      "name": "build",
+      "cmds": ["go build -o ./bin/app ./..."],
+      "deps": ["clean"]
+    },
+    {
+      "name": "test",
+      "cmds": ["go test ./..."],
+      "deps": []
+    },
+    {
+      "name": "lint",
+      "cmds": ["echo linting... (pretend)"],
+      "deps": []
+    },
+    {
+      "name": "ci",
+      "cmds": [],
+      "deps": ["lint", "test", "build"]
+    }
+  ]
+}

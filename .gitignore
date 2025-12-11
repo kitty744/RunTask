@@ -1,0 +1,27 @@
+# Binaries
+runtask
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Build directories
+/bin/
+/build/
+/dist/
+
+# Go build cache and modules
+/pkg/
+**/go.sum
+
+# Temporary files
+*.tmp
+*.log
+*.out
+
+# IDE/editor junk
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
